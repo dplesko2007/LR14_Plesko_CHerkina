@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LR14_Plesko_CHerkina", "LR14_Plesko_CHerkina.csproj", "{27299086-8663-4C4D-8C97-40A830D1D47A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27299086-8663-4C4D-8C97-40A830D1D47A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27299086-8663-4C4D-8C97-40A830D1D47A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27299086-8663-4C4D-8C97-40A830D1D47A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27299086-8663-4C4D-8C97-40A830D1D47A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85296D6E-0DC1-40D9-BAF9-9549B5563191}
+	EndGlobalSection
+EndGlobal
